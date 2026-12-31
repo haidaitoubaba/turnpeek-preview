@@ -5165,3 +5165,16 @@ details.fold[open] > summary {
   color: var(--dim);
   font-size: 14px;
 }
+
+.marks-row {
+  align-items: center;
+  margin-top: 12px;
+}
+.marks-row small {
+  color: var(--dim);
+  font-size: 13px;
+}
+.chip:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
