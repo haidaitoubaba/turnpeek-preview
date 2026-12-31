@@ -5047,12 +5047,41 @@ details.fold[open] > summary {
   overflow: hidden;
   background: var(--stage);
 }
+.pair-stage {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  background: none;
+}
 .pair-stage canvas {
   display: block;
   width: 100%;
   height: auto;
-  max-height: 46vh;
-  object-fit: contain;
+  border-radius: 14px;
+  background: var(--stage);
+}
+/* While two turns are compared the pictures sit side by side in the tab, so the big player keeps only its controls. */
+.report-work.pairing .viewer .stage {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.report-work.pairing .viewer [data-do='zoom'],
+.report-work.pairing .viewer .skier-zoom {
+  display: none;
+}
+@media (min-width: 900px) {
+  .report-work.pairing {
+    grid-template-columns: minmax(400px, 0.6fr) minmax(0, 1.4fr);
+  }
+  .report-work.pairing .pair-stage {
+    gap: 10px;
+    /* Both pictures and the numbers under them fit one screen. */
+    max-width: calc(50vh * 1.5 + 10px);
+  }
 }
 .pair-table {
   width: 100%;
@@ -5223,4 +5252,8 @@ details.fold[open] > summary {
 .tile.swap[aria-pressed='true'] {
   border-style: solid;
   border-color: var(--accent);
+}
+
+.report-work.pairing .viewer .step-btn {
+  white-space: nowrap;
 }
