@@ -5257,3 +5257,16 @@ details.fold[open] > summary {
 .report-work.pairing .viewer .step-btn {
   white-space: nowrap;
 }
+
+.pair-chips {
+  margin-top: 12px;
+}
+details.pair-all {
+  margin-top: 6px;
+  border-top: 0;
+}
+details.pair-all > summary {
+  padding: 8px 0;
+  font-weight: 400;
+  color: var(--link);
+}
