@@ -5264,3 +5264,78 @@ details.fold[open] > summary {
 .pair-chips .more {
   border-style: dashed;
 }
+
+/* Ski or snowboard */
+.sport-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  max-width: 320px;
+  margin: 0 0 16px;
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--soft);
+}
+.sport-choice {
+  min-height: 44px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--dim);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.sport-choice[aria-pressed='true'] {
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+.board-pane {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+}
+.board-pane h2 {
+  margin: 0;
+  font-size: 20px;
+}
+.edge-ask {
+  margin-bottom: 14px;
+}
+.edge-ask .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0;
+}
+.edge-ask .chip {
+  min-height: 44px;
+  padding: 5px 14px;
+}
+.board-turns li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.board-turns .turn-row {
+  flex: 1;
+  min-width: 0;
+  grid-template-columns: 32px max-content minmax(0, 1fr) auto;
+}
+.board-turns .chip {
+  min-height: 44px;
+  min-width: 52px;
+}
+.history-link.board-link {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+}
+@media (max-width: 899px) {
+  .hero .sport-switch {
+    max-width: none;
+  }
+}
+.board-turns .turn-row small {
+  white-space: nowrap;
+  letter-spacing: -0.01em;
+}
